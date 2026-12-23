@@ -1,0 +1,33 @@
+{
+  "prelude": [
+    {"at":17.51, "flight":1.48, "origin":0.397},
+    {"at":18.32, "flight":1.47, "origin":0.267},
+    {"at":18.67, "flight":1.61, "origin":0.712},
+    {"at":19.42, "flight":2.38, "origin":0.508},
+    {"at":19.59, "flight":1.49, "origin":0.793},
+    {"at":19.72, "flight":1.45, "origin":0.193}
+  ],
+  "lambs": [
+    {"at":27.86, "flight":1.09, "origin":0.508},
+    {"at":28.13, "flight":1.17, "origin":0.267},
+    {"at":28.36, "flight":1.20, "origin":0.712}
+  ],
+  "finale": [
+    {"at":29.62, "flight":1.07, "origin":0.122},
+    {"at":29.83, "flight":1.05, "origin":0.878},
+    {"at":30.03, "flight":1.38, "origin":0.193},
+    {"at":30.19, "flight":1.43, "origin":0.793},
+    {"at":30.36, "flight":1.79, "origin":0.456},
+    {"at":30.46, "flight":1.32, "origin":0.338},
+    {"at":30.53, "flight":1.27, "origin":0.642},
+    {"at":30.57, "flight":0.94, "origin":0.878},
+    {"at":30.61, "flight":0.88, "origin":0.122},
+    {"at":30.69, "flight":1.03, "origin":0.574},
+    {"at":30.72, "flight":1.09, "origin":0.397},
+    {"at":30.77, "flight":1.12, "origin":0.267},
+    {"at":30.84, "flight":1.16, "origin":0.712},
+    {"at":30.88, "flight":1.22, "origin":0.508},
+    {"at":30.94, "flight":1.22, "origin":0.793},
+    {"at":30.96, "flight":1.26, "origin":0.193}
+  ]
+}
